@@ -120,6 +120,7 @@ footer .foot-links{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
 .press-photo{margin:0}
 .press-photo img{display:block;width:100%;border-radius:22px;border:1px solid rgba(218,180,105,.28);box-shadow:0 18px 50px rgba(0,0,0,.45)}
 .press-photo figcaption{margin-top:10px;color:#b7ae9f;font-size:12px;line-height:1.5}
+.press-photo figcaption a{color:#e8ca8e;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .epk-kicker{margin:0 0 8px;color:#d8b66f;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
 .epk-hero h1{font-size:34px;text-align:left}
 .epk-role{margin:8px 0 0;color:#e8d5ad;font-size:14px}

@@ -28,10 +28,10 @@
     showPanel(tabs[0].getAttribute("data-player-tab"));
   }
 
-  function copyText(value, statusEl) {
+  function copyText(value, statusEl, label) {
     function done(ok) {
       if (!statusEl) return;
-      statusEl.textContent = ok ? "Copied." : "Copy failed. Select the text and copy it yourself.";
+      statusEl.textContent = ok ? (label + " copied.") : "Copy failed. Select the text and copy it yourself.";
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(value).then(function () { done(true); }).catch(function () { done(false); });
@@ -49,7 +49,9 @@
     btn.addEventListener("click", function () {
       var target = document.querySelector(btn.getAttribute("data-copy"));
       var status = document.querySelector(btn.getAttribute("data-copy-status"));
-      if (target) copyText(target.textContent.trim(), status);
+      if (!target) return;
+      var label = btn.getAttribute("data-copy-label") || "Text";
+      copyText(target.textContent.trim(), status, label);
     });
   });
 })();
