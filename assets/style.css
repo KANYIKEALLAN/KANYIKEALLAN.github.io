@@ -189,3 +189,13 @@ footer .foot-links{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
  html{scroll-behavior:auto}
  .card,.btn{transition:none}
 }
+
+/* New releases */
+.release-grid{display:grid;gap:10px}
+.release{display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:center;padding:12px;border:1px solid rgba(218,180,105,.24);border-radius:18px;background:linear-gradient(145deg,#1b1915,#11110f)}
+.release img{display:block;width:104px;height:104px;border-radius:12px;object-fit:cover;background:#1a1712;border:1px solid rgba(218,180,105,.18)}
+.release-body{min-width:0}
+.release h3{margin:0 0 4px;font-family:Cinzel,Georgia,serif;font-size:16px;line-height:1.25;color:#f3e2b8}
+.release-meta{margin:0 0 10px;color:#b7ae9f;font-size:12px}
+.release-links{display:flex;flex-wrap:wrap;gap:7px}
+@media (max-width:380px){.release{grid-template-columns:84px 1fr;gap:12px}.release img{width:84px;height:84px}.release h3{font-size:15px}}
